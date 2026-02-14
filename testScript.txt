@@ -1,0 +1,288 @@
+Script started on Sat Feb 14 11:53:41 2026
+[1m[7m%[27m[1m[0m                                                                                                            [0m[27m[24m[Jdotoku@Sandeshs-MBP cpp % [K[?2004hexitpython3 main.py[15Dexit           [11Dpython3 main.py[15Dexit           [11D    [7mmake run[27m[8D[27mm[27ma[27mk[27me[27m [27mr[27mu[27mn[?2004l
+Running Ride Sharing System...
+
+./ride_sharing_system
+
+======================================================================
+RIDE SHARING SYSTEM - OOP DEMONSTRATION
+======================================================================
+
+Demonstrating Object-Oriented Programming Principles:
+  • Encapsulation: Private attributes with controlled access
+  • Inheritance: Base Ride class with specialized subclasses
+  • Polymorphism: Overridden fare() method across ride types
+
+Advanced Features:
+  ✓ Multi-Stop Rides: Add waypoints to your journey
+  ✓ Ride Scheduling: Schedule rides for future times
+  ✓ Ride Splitting: Share rides and split costs
+  ✓ Driver Earnings Analytics: Detailed performance insights
+
+======================================================================
+                      POLYMORPHISM DEMONSTRATION
+======================================================================
+
+Processing various ride types polymorphically:
+
+StandardRide    - R1
+  Route: Downtown → Airport
+  Distance: 15.50 mi | Fare: $25.75
+
+PremiumRide     - R2
+  Route: Hotel Plaza → Business District
+  Distance: 8.20 mi | Fare: $28.50
+
+EconomyRide     - R3
+  Route: Train Station → University
+  Distance: 5.00 mi | Fare: $6.50
+
+StandardRide    - R4 [🚿2 stops]
+  Route: Mall → Hospital
+  Distance: 5.50 mi | Fare: $13.75
+
+PremiumRide     - R5 [🚿2 stops]
+  Route: Airport → Luxury Resort
+  Distance: 28.00 mi | Fare: $81.00
+
+SharedRide      - R6
+  Route: University → Stadium
+  Distance: 7.00 mi | Fare: $6.60
+
+------------------------------------------------------------
+Total Distance: 69.20 miles
+Total Fare: $162.10
+
+======================================================================
+                     ENCAPSULATION DEMONSTRATION
+======================================================================
+
+Created Drivers:
+
+Driver(Name: Sarah Johnson, Rating: 4.80★)
+Driver(Name: Michael Chen, Rating: 4.90★)
+
+Created Riders:
+
+Rider(Name: Emily Williams, Total Rides: 0)
+Rider(Name: David Brown, Total Rides: 0)
+
+📱 Riders requesting rides:
+
+Ride R1 requested by Emily Williams
+  Estimated fare: $25.75
+Ride R3 requested by Emily Williams
+  Estimated fare: $6.50
+Ride R2 requested by David Brown
+  Estimated fare: $28.50
+Ride R5 requested by David Brown
+  Estimated fare: $81.00
+
+Shared ride demonstration (Ride splitting):
+  Total fare: $6.60
+  Fare per rider: $2.20
+  Riders: 3/4 seats filled
+
+Drivers completing rides:
+
+Ride R1 added to driver Sarah Johnson's history
+Ride R3 added to driver Sarah Johnson's history
+Ride R4 added to driver Sarah Johnson's history
+Ride R2 added to driver Michael Chen's history
+Ride R5 added to driver Michael Chen's history
+Ride R6 added to driver Michael Chen's history
+
+======================================================================
+                      INHERITANCE DEMONSTRATION
+======================================================================
+
+Detailed Ride Information (showing inherited and overridden methods):
+
+Ride ID: R100
+Type: StandardRide
+From: City Center
+To: Suburbs
+Distance: 12.00 miles
+Fare: $20.50
+Status: Pending
+Timestamp: 2026-02-14 11:53:49
+
+------------------------------------------------------------
+
+Ride ID: R101
+Type: PremiumRide
+From: Executive Tower
+To: Private Airport
+Distance: 20.00 miles
+Fare: $58.00
+Status: Pending
+Timestamp: 2026-02-14 11:53:49
+Vehicle Type: Mercedes S-Class
+
+------------------------------------------------------------
+
+Ride ID: R102
+Type: EconomyRide
+From: Bus Station
+To: Local Market
+Distance: 3.50 miles
+Fare: $5.00
+Status: Pending
+Timestamp: 2026-02-14 11:53:49
+
+------------------------------------------------------------
+
+Ride ID: R103
+Type: StandardRide
+From: Home
+To: Office
+Distance: 10.00 miles
+Fare: $17.50
+Status: Scheduled
+Scheduled For: 2026-02-14 13:53:49
+Timestamp: 2026-02-14 11:53:49
+
+------------------------------------------------------------
+
+
+======================================================================
+                            SYSTEM SUMMARY
+======================================================================
+
+
+==================================================
+DRIVER PROFILE
+==================================================
+Driver ID: D001
+Name: Sarah Johnson
+Rating: 4.80 ★
+Status: Available
+Total Rides: 3
+Total Earnings: $46.00
+Average Fare: $15.33
+==================================================
+
+Rides for Sarah Johnson:
+--------------------------------------------------
+1. StandardRide (ID: R1, $25.75)
+2. EconomyRide (ID: R3, $6.50)
+3. StandardRide (ID: R4, $13.75)
+
+
+============================================================
+EARNINGS ANALYTICS FOR Sarah Johnson
+============================================================
+
+Earnings by Ride Type:
+  EconomyRide         $6.50    (14.13%)
+  StandardRide        $39.50   (85.87%)
+
+Peak Earning Hours:
+  11:00 - 12:00  $46.00
+
+Summary Statistics:
+  Total Rides: 3
+  Total Earnings: $46.00
+  Average per Ride: $15.33
+  Highest Fare: $25.75 (StandardRide)
+============================================================
+
+
+
+==================================================
+DRIVER PROFILE
+==================================================
+Driver ID: D002
+Name: Michael Chen
+Rating: 4.90 ★
+Status: Available
+Total Rides: 3
+Total Earnings: $116.10
+Average Fare: $38.70
+==================================================
+
+Rides for Michael Chen:
+--------------------------------------------------
+1. PremiumRide (ID: R2, $28.50)
+2. PremiumRide (ID: R5, $81.00)
+3. SharedRide (ID: R6, $6.60)
+
+
+============================================================
+EARNINGS ANALYTICS FOR Michael Chen
+============================================================
+
+Earnings by Ride Type:
+  PremiumRide         $109.50  (94.32%)
+  SharedRide          $6.60    (5.68%)
+
+Peak Earning Hours:
+  11:00 - 12:00  $116.10
+
+Summary Statistics:
+  Total Rides: 3
+  Total Earnings: $116.10
+  Average per Ride: $38.70
+  Highest Fare: $81.00 (PremiumRide)
+============================================================
+
+
+
+==================================================
+RIDER PROFILE
+==================================================
+Rider ID: U001
+Name: Emily Williams
+Payment Method: Credit Card
+Total Rides Requested: 2
+Completed Rides: 2
+Total Spent: $32.25
+Average Fare: $16.12
+==================================================
+
+Ride History for Emily Williams:
+============================================================
+
+1. R1 - Completed
+   Downtown → Airport
+   Distance: 15.50 mi | Fare: $25.75
+
+2. R3 - Completed
+   Train Station → University
+   Distance: 5.00 mi | Fare: $6.50
+
+
+==================================================
+RIDER PROFILE
+==================================================
+Rider ID: U002
+Name: David Brown
+Payment Method: Digital Wallet
+Total Rides Requested: 2
+Completed Rides: 2
+Total Spent: $109.50
+Average Fare: $54.75
+==================================================
+
+Ride History for David Brown:
+============================================================
+
+1. R2 - Completed
+   Hotel Plaza → Business District
+   Distance: 8.20 mi | Fare: $28.50
+
+2. R5 - Completed
+   Airport → Luxury Resort
+   Distance: 28.00 mi | Fare: $81.00
+
+
+======================================================================
+                          PROGRAM COMPLETED
+======================================================================
+
+All OOP principles successfully demonstrated! 
+Advanced features showcased: Multi-stops, Scheduling, Ride Splitting, Earnings Analytics
+
+[1m[7m%[27m[1m[0m                                                                                                            [0m[27m[24m[Jdotoku@Sandeshs-MBP cpp % [K[?2004heexit[?2004l
+
+Script done on Sat Feb 14 11:53:52 2026
